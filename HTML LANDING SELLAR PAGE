@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>100 Viral AI Hooks | S. P. Akinola</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #0b0c2a;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    h1 {
+      font-size: 2.6em;
+      color: #00c8ff;
+    }
+    h2 {
+      color: #ff33aa;
+      font-weight: 600;
+    }
+    p {
+      font-size: 1.1em;
+      line-height: 1.7em;
+    }
+    .btn {
+      background-color: #00c8ff;
+      color: #0b0c2a;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 15px 35px;
+      border-radius: 50px;
+      display: inline-block;
+      margin-top: 20px;
+      transition: all 0.3s ease;
+    }
+    .btn:hover {
+      background-color: #ff33aa;
+      color: white;
+      transform: scale(1.05);
+    }
+    .book-img {
+      width: 80%;
+      max-width: 500px;
+      margin-top: 20px;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    }
+    .features {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      margin-top: 40px;
+    }
+    .feature {
+      background: #101244;
+      border-radius: 15px;
+      padding: 20px;
+    }
+    footer {
+      margin-top: 60px;
+      font-size: 0.9em;
+      color: #aaa;
+    }
+    a { color: #00c8ff; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>100 VIRAL AI HOOKS</h1>
+    <h2>The Ultimate Guide to Content That Goes Viral</h2>
+
+    <img src="YOUR_BOOK_IMAGE_URL_HERE" alt="100 Viral AI Hooks Book" class="book-img" />
+
+    <p>
+      Discover <strong>100 powerful AI-generated hooks</strong> that can make your videos,
+      reels, and posts go viral across TikTok, Instagram, YouTube, and Facebook.  
+      Learn the secrets top creators use to grab attention in the first 3 seconds — 
+      powered by AI intelligence and human psychology.
+    </p>
+
+    <div class="features">
+      <div class="feature">
+        <h3>💡 Ready-to-Use Hooks</h3>
+        <p>Instantly copy & paste viral hooks for videos, ads, and posts that stop scrolling thumbs.</p>
+      </div>
+      <div class="feature">
+        <h3>🤖 AI + Human Tested</h3>
+        <p>Each hook is crafted with AI tools and refined by real creators for engagement that converts.</p>
+      </div>
+      <div class="feature">
+        <h3>🚀 10x Your Reach</h3>
+        <p>Perfect for creators, marketers, coaches, and influencers ready to explode their visibility.</p>
+      </div>
+    </div>
+
+    <a href="https://selar.com/receipt/S25FPZ15N" class="btn" target="_blank">💥 BUY NOW ON SELAR</a>
+
+    <p style="margin-top:30px;">Also connect with AI tools here 👉  
+      <a href="https://wa.me/18002428478?text=Hi%20ChatGPT%21%20(Referral%20code%3A%20S1H970)" target="_blank">Message ChatGPT on WhatsApp</a>
+    </p>
+
+    <footer>
+      <p>© 2025 V. G. TECHNOLOGY — AI Solutions for Smart Creators.<br>
+      📱 WhatsApp: <a href="https://wa.me/08141792551" target="_blank">08141792551</a></p>
+    </footer>
+  </div>
+</body>
+</html>
